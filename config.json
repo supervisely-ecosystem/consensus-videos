@@ -12,8 +12,8 @@
 		"visualization stats",
 		"collaboration"
 	],
-	"docker_image": "supervisely/collaboration:6.73.182",
-	"instance_version": "6.11.10",
+	"docker_image": "supervisely/collaboration:6.73.564",
+	"instance_version": "6.15.60",
 	"context_menu": {
 		"target": ["videos_project", "videos_dataset", "ecosystem"]
 	},
